@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: smognet
+      POSTGRES_USER: smognet
+      POSTGRES_PASSWORD: smognet
+    ports:
+      - "5432:5432"
+    volumes:
+      - smognet-postgres:/var/lib/postgresql/data
+
+volumes:
+  smognet-postgres:
